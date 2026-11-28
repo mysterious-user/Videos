@@ -1,0 +1,26 @@
+{
+  "job_id": "2026-11-28-test-001",
+  "script_rev": "HEAD",
+  "duration_target_s": 30,
+  "aspect": "16:9",
+  "resolution": "1080p",
+  "fps": 24,
+  "voice": {
+    "enabled": true,
+    "style": "calm, confident, slightly amused",
+    "lang": "en-US",
+    "gender": "female"
+  },
+  "music": {
+    "mood": "minimal synth",
+    "duck_vo": true
+  },
+  "captions": {
+    "burned_in": true,
+    "sidecar_srt": true
+  },
+  "deliverables": ["mp4_h264", "poster_jpg", "srt"],
+  "preview_first": true,
+  "preview_seconds": 10,
+  "notes": "Calibration job. Report capabilities in status.json warnings."
+}

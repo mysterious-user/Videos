@@ -1,0 +1,72 @@
+{
+  "job_id": "2026-11-28-test-001",
+  "total_s": 30,
+  "shots": [
+    {
+      "id": "s01",
+      "in": 0.0,
+      "out": 5.0,
+      "visual": "close-up of a hand writing one line in a paper notebook, warm morning light, shallow depth of field, slow drift right",
+      "camera": "slow drift right",
+      "vo": "You write it down so you won't forget it.",
+      "text": null,
+      "transition": "cut",
+      "audio_cue": null
+    },
+    {
+      "id": "s02",
+      "in": 5.0,
+      "out": 10.0,
+      "visual": "the same notebook now buried under papers and a coffee cup, cooler light, static frame, slight handheld wobble",
+      "camera": "static",
+      "vo": "Then you forget where you wrote it.",
+      "text": "Somewhere",
+      "transition": "cut",
+      "audio_cue": null
+    },
+    {
+      "id": "s03",
+      "in": 10.0,
+      "out": 15.0,
+      "visual": "top-down of scattered notes lifting off a desk and settling into one neat stack, soft shadows, no hands",
+      "camera": "top-down, slow push in",
+      "vo": "Fold puts every note in one place, and finds it by meaning.",
+      "text": "One place",
+      "transition": "dissolve",
+      "audio_cue": "music opens up"
+    },
+    {
+      "id": "s04",
+      "in": 15.0,
+      "out": 20.0,
+      "visual": "screen recording of a search box, a short phrase typed in, results appearing instantly, cursor blinking",
+      "camera": "static screen capture",
+      "vo": "Type a feeling. Get the note back.",
+      "text": "\"that idea about pricing\"",
+      "transition": "cut",
+      "audio_cue": "soft keystroke clicks"
+    },
+    {
+      "id": "s05",
+      "in": 20.0,
+      "out": 25.0,
+      "visual": "empty desk, single notebook closed, evening light raking across the surface, very slow push in",
+      "camera": "slow push in",
+      "vo": "No folders. No tags. No system to maintain.",
+      "text": null,
+      "transition": "cut",
+      "audio_cue": null
+    },
+    {
+      "id": "s06",
+      "in": 25.0,
+      "out": 30.0,
+      "visual": "the notebook closed, product name appearing in clean type on a plain background, gentle hold",
+      "camera": "static",
+      "vo": "Fold. Write it once.",
+      "text": "Fold",
+      "transition": "fade to black",
+      "audio_cue": "music resolves, tail out"
+    }
+  ]
+}
